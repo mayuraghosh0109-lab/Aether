@@ -1,0 +1,220 @@
+.detail-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1625 0%, #252b3f 100%);
+    padding: 2rem 0;
+}
+
+.detail-page-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* ─────────────────────────────────────────────
+   HEADER SECTION
+   ───────────────────────────────────────────── */
+
+.detail-header {
+    margin-bottom: 3rem;
+}
+
+.back-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(201, 169, 110, 0.3);
+    color: #C9A96E;
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    margin-bottom: 2rem;
+    display: inline-block;
+}
+
+.back-btn:hover {
+    background: rgba(201, 169, 110, 0.2);
+    border-color: #C9A96E;
+    transform: translateX(-5px);
+}
+
+.detail-hero {
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.detail-icon {
+    font-size: 5rem;
+    margin-bottom: 1.5rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.detail-hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    color: #C9A96E;
+    margin-bottom: 1rem;
+}
+
+.detail-subtitle {
+    font-size: 1.2rem;
+    color: #999;
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.detail-meta {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.meta-item {
+    background: rgba(201, 169, 110, 0.1);
+    border: 1px solid rgba(201, 169, 110, 0.3);
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    color: #E8C98A;
+    font-weight: 500;
+}
+
+/* ─────────────────────────────────────────────
+   CONTENT LAYOUT
+   ───────────────────────────────────────────── */
+
+.detail-content {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 3rem;
+}
+
+/* MAIN SECTION */
+.detail-main {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* SIDE CARD */
+.detail-side {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(201, 169, 110, 0.2);
+    border-radius: 16px;
+    padding: 2rem;
+    height: fit-content;
+    position: sticky;
+    top: 2rem;
+}
+
+/* ─────────────────────────────────────────────
+   SECTIONS
+   ───────────────────────────────────────────── */
+
+.detail-section {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(201, 169, 110, 0.15);
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+.detail-section h2 {
+    color: #C9A96E;
+    font-family: 'Cormorant Garamond', serif;
+    margin-bottom: 1rem;
+}
+
+.detail-section p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+/* LISTS */
+.detail-list {
+    list-style: none;
+    padding: 0;
+}
+
+.detail-list li {
+    padding: 0.7rem 0;
+    color: #ddd;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.detail-list li:last-child {
+    border-bottom: none;
+}
+
+/* ─────────────────────────────────────────────
+   SIDE CARD ELEMENTS
+   ───────────────────────────────────────────── */
+
+.price-box {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.price {
+    font-size: 2.2rem;
+    color: #C9A96E;
+    font-weight: bold;
+}
+
+.duration {
+    color: #999;
+    margin-top: 0.5rem;
+}
+
+.book-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #C9A96E 0%, #E8C98A 100%);
+    color: #1a1625;
+    border: none;
+    padding: 1rem;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(201, 169, 110, 0.3);
+}
+
+/* ─────────────────────────────────────────────
+   RESPONSIVE
+   ───────────────────────────────────────────── */
+
+@media (max-width: 900px) {
+    .detail-content {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-side {
+        position: relative;
+        top: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .detail-hero h1 {
+        font-size: 2rem;
+    }
+
+    .detail-meta {
+        gap: 1rem;
+    }
+}

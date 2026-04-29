@@ -1,0 +1,255 @@
+/* ─────────────────────────────────────────────
+   ADMIN PANEL LAYOUT
+   ───────────────────────────────────────────── */
+
+.admin-panel {
+    min-height: 100vh;
+    background: #f5f7fa;
+    color: #1a1625;
+}
+
+.admin-header {
+    background: linear-gradient(135deg, #1a1625 0%, #252b3f 100%);
+    color: white;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* ✅ FIXED */
+}
+
+.admin-header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    margin: 0;
+    color: #C9A96E;
+}
+
+.admin-header button {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.admin-header button:hover {
+    background: white;
+    color: #1a1625;
+}
+
+/* ─────────────────────────────────────────────
+   NAVIGATION
+   ───────────────────────────────────────────── */
+
+.admin-nav {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    background: white;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.admin-nav button {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 500;
+    color: #666;
+    transition: 0.2s;
+}
+
+.admin-nav button.active {
+    background: linear-gradient(135deg, #C9A96E, #E8C98A);
+    color: #1a1625;
+}
+
+.admin-nav button:hover {
+    background: rgba(201, 169, 110, 0.1);
+}
+
+/* ─────────────────────────────────────────────
+   CONTENT
+   ───────────────────────────────────────────── */
+
+.admin-content {
+    padding: 2rem;
+}
+
+/* ─────────────────────────────────────────────
+   SECTIONS
+   ───────────────────────────────────────────── */
+
+.admin-section {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.admin-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.admin-section-header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.admin-section-header p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* ─────────────────────────────────────────────
+   BUTTONS
+   ───────────────────────────────────────────── */
+
+.admin-btn-primary {
+    background: linear-gradient(135deg, #C9A96E, #E8C98A);
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.admin-btn-primary:hover {
+    transform: translateY(-1px);
+}
+
+/* ─────────────────────────────────────────────
+   PLACEHOLDER
+   ───────────────────────────────────────────── */
+
+.admin-placeholder {
+    text-align: center;
+    padding: 3rem;
+    color: #777;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   BOOKING MANAGEMENT - ADMIN STYLES
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Status Filter Tabs */
+.status-filter-tabs {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #e0e0e0;
+    overflow-x: auto;
+}
+
+.filter-tab {
+    background: transparent;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-weight: 500;
+    color: #666;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.filter-tab:hover {
+    color: #333;
+    background: rgba(0, 0, 0, 0.02);
+}
+
+.filter-tab.active {
+    color: #C9A96E;
+    border-bottom-color: #C9A96E;
+    background: rgba(201, 169, 110, 0.05);
+}
+
+.filter-count {
+    background: #e0e0e0;
+    color: #666;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.filter-tab.active .filter-count {
+    background: #C9A96E;
+    color: white;
+}
+
+/* Success Message in Booking Form */
+.success-message {
+    background: linear-gradient(135deg, #4CAF50 0%, #66BB6A 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    text-align: center;
+    animation: slideDown 0.4s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.success-message h4 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.3rem;
+}
+
+.success-message p {
+    margin: 0.3rem 0;
+    opacity: 0.95;
+}
+
+/* Admin Button Small */
+.admin-btn-small {
+    padding: 0.5rem 1rem;
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.admin-btn-small:hover {
+    background: #e0e0e0;
+}
+
+/* FIXED missing class (your code was cut here) */
+.admin-btn-danger {
+    background: #ffebee;
+    border: 1px solid #ef5350;
+    color: #d32f2f;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.admin-btn-danger:hover {
+    background: #ef5350;
+    color: white;
+}
